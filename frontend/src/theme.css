@@ -1,0 +1,53 @@
+:root{--ink:#173b36;--muted:#657b74;--line:#d8e5dd;--green:#347d68;--deep:#123c37;--coral:#d7654b;--cream:#f8fbf7;--blue:#3f7198;--canvas:#f1f6f2;--gold:#e5ad4e}
+body{background:linear-gradient(135deg,#f4f8f4 0%,#edf4ef 48%,#f7f4ed 100%);color:var(--ink)}
+.brand-mark{background:#dff0e5;color:#246650}
+.stat-icon.blue{background:#e5edf4;color:var(--blue)}
+.side-nav button.active{box-shadow:inset 3px 0 var(--gold)}
+.panel,.hero-stat,.stat-card{border-color:#dce7df;box-shadow:0 8px 26px #193f3510}
+.panel-heading{gap:16px}
+.ledger-heading-actions{display:flex;align-items:center;gap:8px}
+.ledger-heading-actions .btn{margin-top:0}
+.recurring-heading-actions{display:flex;align-items:center;gap:8px}
+.budget-forecast{display:flex;gap:28px;margin-top:10px}
+.budget-forecast span{display:grid;gap:3px}
+.budget-forecast small{color:var(--muted);font-size:10px}
+.budget-forecast strong{color:var(--deep);font-size:12px}
+.budget-strip.warning .budget-forecast strong{color:#a84b39}
+.category-budget-progress{margin-bottom:18px;padding:19px 21px}
+.category-budget-progress .panel-heading>span{color:var(--muted);font-size:11px}
+.category-budget-progress-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px;margin-top:16px}
+.category-budget-progress-row{min-width:0;padding:11px 12px;border:1px solid #e7eee8;border-radius:8px;background:#fbfdfb}
+.category-budget-progress-copy{display:grid;gap:6px;margin-bottom:8px;font-size:11px}
+.category-budget-progress-title,.category-budget-progress-amount{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.category-budget-progress-title>span{display:flex;align-items:center;gap:6px;min-width:0;color:var(--ink)}
+.category-budget-progress-title>span svg{flex:0 0 auto}
+.category-budget-progress-title>strong{color:var(--deep);font-size:11px}
+.category-budget-progress-amount>strong{color:var(--deep);font-size:12px}
+.category-budget-progress-amount>span{overflow:hidden;color:var(--muted);font-size:9px;text-overflow:ellipsis;white-space:nowrap}
+.category-budget-progress-row.near .category-budget-progress-title>span,.category-budget-progress-row.near .category-budget-progress-title>strong{color:#98640d}
+.category-budget-progress-row.over .category-budget-progress-title>span,.category-budget-progress-row.over .category-budget-progress-title>strong,.category-budget-progress-row.over .category-budget-progress-amount>strong{color:#b14f3c}
+.category-budget-track{height:5px;overflow:hidden;border-radius:8px;background:#e8eee9}
+.category-budget-track i{display:block;height:100%;border-radius:inherit;background:#438b79;transition:width .2s ease}
+.category-budget-progress-row.near .category-budget-track i{background:#dfa943}
+.category-budget-progress-row.over .category-budget-track i{background:#d7654b}
+.category-budget-status{display:block;margin-top:5px;color:var(--muted);font-size:10px}
+.smart-alert-panel{margin-top:18px;padding:20px}
+.smart-alert-list{display:grid;gap:12px;margin-top:15px}
+.smart-alert-row{display:flex;align-items:center;gap:11px;min-width:0}
+.smart-alert-icon{width:30px;height:30px;flex:0 0 auto;display:grid;place-items:center;border-radius:8px;background:#fff1dc;color:#ae7415}
+.smart-alert-row strong,.smart-alert-row small{display:block}
+.smart-alert-row strong{font-size:12px;color:var(--ink)}
+.smart-alert-row small{margin-top:3px;color:var(--muted);font-size:10px}
+.smart-alert-empty{margin-top:14px;color:var(--muted);font-size:12px;line-height:1.5}
+.chart-controls{display:flex;gap:3px;padding:3px;border:1px solid var(--line);border-radius:8px;background:#f1f6f2}
+.chart-period{min-width:38px;padding:6px 9px;border-radius:6px;background:transparent;color:var(--muted);font-size:11px;font-weight:700;transition:background .18s ease,color .18s ease,box-shadow .18s ease}
+.chart-period:hover{color:var(--deep);background:#e4eee7}
+.chart-period.is-active{background:var(--deep);color:#fff;box-shadow:0 2px 5px #123c3725}
+.rhythm-summary{display:flex;align-items:baseline;gap:9px;margin:20px 0 2px}
+.rhythm-summary strong{font-size:20px;color:var(--deep)}
+.rhythm-summary span{font-size:11px;color:var(--muted)}
+.bar-col i{background:linear-gradient(180deg,#56a58a 0%,#2e715f 100%);transition:height .28s ease,filter .18s ease}
+.bar-col:hover i{filter:saturate(1.25);background:linear-gradient(180deg,#e5ad4e 0%,#d7654b 100%)}
+.category-row .dot{box-shadow:0 0 0 3px #fff}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+@media(max-width:540px){.chart-controls{margin-left:auto}.rhythm-summary{margin-top:15px}.bar-col small{font-size:9px}.budget-forecast{gap:16px}.category-budget-progress-list{grid-template-columns:1fr}.category-budget-progress{padding:16px}.recurring-heading-actions,.ledger-heading-actions{flex-wrap:wrap;margin-top:14px}.recurring-heading-actions .btn,.ledger-heading-actions .btn{margin-top:0}}

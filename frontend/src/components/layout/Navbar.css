@@ -1,0 +1,2 @@
+.header-clock{margin-left:auto;margin-right:20px;text-align:right;white-space:nowrap}.header-clock strong,.header-clock span{display:block}.header-clock strong{font-size:14px;color:var(--ink);font-variant-numeric:tabular-nums}.header-clock span{font-size:10px;color:var(--muted);margin-top:3px}.top-actions{flex:0 0 auto}
+@media(max-width:540px){.header-clock{margin:0 8px 0 auto}.header-clock strong{font-size:12px}.header-clock span{font-size:8px}.top-actions{gap:5px}}

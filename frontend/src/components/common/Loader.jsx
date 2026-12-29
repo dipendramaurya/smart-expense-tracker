@@ -1,0 +1,1 @@
+export default function Loader({ fullScreen = false }) { return <div className={fullScreen ? 'loader-screen' : 'loader'}><span className="spinner" />{fullScreen && <span>Preparing your workspace...</span>}</div>; }

@@ -1,0 +1,4 @@
+import { useEffect, useState } from 'react';
+import { Lightbulb, Sparkles } from 'lucide-react';
+import api from '../../api/axiosInstance';
+export default function FinancialAdvisor() { const [insights, setInsights] = useState([]); useEffect(() => { api.get('/ai/insights').then(({ data }) => setInsights(data.insights || [])).catch(() => setInsights(['Start adding expenses to receive smart financial insights.'])); }, []); return <section className="advisor"><div className="advisor-head"><span className="ai-badge"><Sparkles size={15} /> PULSE AI</span><Lightbulb size={20} /></div><h3>A little perspective</h3><p className="advisor-intro">Patterns are easier to see when your money has a voice.</p><div className="insights">{insights.slice(0, 3).map((insight, i) => <div className="insight" key={i}><span>0{i + 1}</span><p>{insight.replace(/^[^a-zA-Z]*/, '')}</p></div>)}</div></section>; }
