@@ -104,11 +104,16 @@ cd ../frontend
 npm install
 ```
 
-5. Optional: create `frontend/.env` if the backend is not running on `http://localhost:5000`:
+5. Optional: create `frontend/.env` to use a different backend:
 
 ```env
 VITE_API_URL=http://localhost:5000/api
 ```
+
+The deployed backend is available at:
+
+- API: `https://smart-expense-tracker-2-6j6h.onrender.com`
+- API base URL: `https://smart-expense-tracker-2-6j6h.onrender.com/api`
 
 > Never commit real database credentials or JWT secrets to source control.
 
